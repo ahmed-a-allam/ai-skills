@@ -1,20 +1,22 @@
 # AI Agent Skills (`SKILL.md`)
 
+![Total Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/total?label=Total%20Downloads&style=flat-square&color=6b8e23)
+
 Pragmatic, lightweight AI agent skills (`SKILL.md`) that turn complex academic, communication, and productivity workflows into safe, repeatable protocols. Every skill follows one core philosophy: keep the 20% of guardrails that deliver 90% of reliability — zero rule bloat, strict safety boundaries, and clear separation between creative exploration and verification.
 
 ## Skills Catalog & Direct Downloads
 
 All skills are packaged as individual **GitHub Releases** so you can download any skill directly as a `.zip` archive.
 
-| Skill | Category | Summary | Direct Download |
-| :--- | :--- | :--- | :--- |
-| **`academic-email-adviser`** | Academic & Research | Predatory journal triage & evidence-based academic email strategist. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/academic-email-adviser-v1.0.0/academic-email-adviser.zip) |
-| **`obsidian-lecture-map`** | Academic & Research | Bilingual (Arabic/English) lecture & transcript synthesizer for Obsidian. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/obsidian-lecture-map-v1.0.0/obsidian-lecture-map.zip) |
-| **`bioinfo-study-notes`** | Academic & Research | Bioinformatics lecture & RNA-seq codebase study guide builder. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/bioinfo-study-notes-v1.0.0/bioinfo-study-notes.zip) |
-| **`gmail-eisenhower-triage`** | Email & Productivity | Safe, label-only Gmail inbox sorter using two-pass Eisenhower triage. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/gmail-eisenhower-triage-v1.0.0/gmail-eisenhower-triage.zip) |
-| **`chat-to-obsidian`** | Digital Minimalism | Drains long AI chats into durable Obsidian notes across 5 specialized modes. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/chat-to-obsidian-v1.0.0/chat-to-obsidian.zip) |
-| **`life-coach`** | Personal Productivity | Energy-aware daily triage (Eisenhower × 4-level Energy/Health) & GROW coaching. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/life-coach-v1.0.0/life-coach.zip) |
-| **`arabic-editor`** | Writing & Editing | Dual-layer Arabic copy editor separating strict proofreading from optional style polish. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/arabic-editor-v1.0.0/arabic-editor.zip) |
+| Skill | Category | Summary | Direct Download | Downloads |
+| :--- | :--- | :--- | :--- | :--- |
+| **`academic-email-adviser`** | Academic & Research | Predatory journal triage & evidence-based academic email strategist. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/academic-email-adviser-v1.0.0/academic-email-adviser.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/academic-email-adviser-v1.0.0/total?label=downloads&style=flat-square) |
+| **`obsidian-lecture-map`** | Academic & Research | Bilingual (Arabic/English) lecture & transcript synthesizer for Obsidian. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/obsidian-lecture-map-v1.0.0/obsidian-lecture-map.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/obsidian-lecture-map-v1.0.0/total?label=downloads&style=flat-square) |
+| **`bioinfo-study-notes`** | Academic & Research | Bioinformatics lecture & RNA-seq codebase study guide builder. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/bioinfo-study-notes-v1.0.0/bioinfo-study-notes.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/bioinfo-study-notes-v1.0.0/total?label=downloads&style=flat-square) |
+| **`gmail-eisenhower-triage`** | Email & Productivity | Safe, label-only Gmail inbox sorter using two-pass Eisenhower triage. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/gmail-eisenhower-triage-v1.0.0/gmail-eisenhower-triage.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/gmail-eisenhower-triage-v1.0.0/total?label=downloads&style=flat-square) |
+| **`chat-to-obsidian`** | Digital Minimalism | Drains long AI chats into durable Obsidian notes across 5 specialized modes. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/chat-to-obsidian-v1.0.0/chat-to-obsidian.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/chat-to-obsidian-v1.0.0/total?label=downloads&style=flat-square) |
+| **`life-coach`** | Personal Productivity | Energy-aware daily triage (Eisenhower × 4-level Energy/Health) & GROW coaching. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/life-coach-v1.0.0/life-coach.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/life-coach-v1.0.0/total?label=downloads&style=flat-square) |
+| **`arabic-editor`** | Writing & Editing | Dual-layer Arabic copy editor separating strict proofreading from optional style polish. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/arabic-editor-v1.0.0/arabic-editor.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/arabic-editor-v1.0.0/total?label=downloads&style=flat-square) |
 
 ---
 
