@@ -17,6 +17,7 @@ All skills are packaged as individual **GitHub Releases** so you can download an
 | **`chat-to-obsidian`** | Digital Minimalism | Drains long AI chats into durable Obsidian notes across 5 specialized modes. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/chat-to-obsidian-v1.0.0/chat-to-obsidian.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/chat-to-obsidian-v1.0.0/total?label=downloads&style=flat-square) |
 | **`life-coach`** | Personal Productivity | Energy-aware daily triage (Eisenhower × 4-level Energy/Health) & GROW coaching. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/life-coach-v1.0.0/life-coach.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/life-coach-v1.0.0/total?label=downloads&style=flat-square) |
 | **`arabic-editor`** | Writing & Editing | Dual-layer Arabic copy editor separating strict proofreading from optional style polish. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/arabic-editor-v1.0.0/arabic-editor.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/arabic-editor-v1.0.0/total?label=downloads&style=flat-square) |
+| **`windows-lean-tune`** | System & Windows | Zero-harm Windows C: cache cleaner, Downloads offloader, and startup trimmer with auto `undo.ps1` rollback. | [Download v1.0.0](https://github.com/ahmed-a-allam/ai-skills/releases/download/windows-lean-tune-v1.0.0/windows-lean-tune.zip) | ![Downloads](https://img.shields.io/github/downloads/ahmed-a-allam/ai-skills/windows-lean-tune-v1.0.0/total?label=downloads&style=flat-square) |
 
 ---
 
@@ -53,6 +54,10 @@ All skills are packaged as individual **GitHub Releases** so you can download an
 #### `arabic-editor` · *Dual-Layer Arabic Copy Editor*
 - **Philosophy:** Fix language without hijacking the author's voice, rhythm, or dialect.
 - **Functionality:** Separates strict zero-style-change linguistic proofreading (Part 1) from optional literary and structural suggestions (Part 2).
+
+#### `windows-lean-tune` · *Zero-Harm Windows C: Cache & Background Optimizer*
+- **Philosophy:** Never touch personal files or core OS services — run Read-Only Audit first, generate an `undo.ps1` rollback script before any change, and only touch explicitly approved items.
+- **Functionality:** Frees `C:` space by clearing regenerable caches, safely offloads `Downloads` to a secondary partition with verified copy-then-recycle migration, trims approved startup apps, and prints a clean Before/After summary.
 
 ---
 
