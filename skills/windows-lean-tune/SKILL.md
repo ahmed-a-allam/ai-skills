@@ -15,16 +15,19 @@ Run a read-only PowerShell scan (UTF-8, `-LiteralPath`):
 - `C:\Users\<user>\Downloads` total size/file count and top regenerable cache sizes (`%TEMP%`, `CrashDumps`, `D3DSCache`, browser/app/dev caches).
 - Startup entries (Registry `Run` keys, Startup folder, Scheduled Tasks) + top background RAM/CPU consumers.
 
-### O2 — Simple Plain-Language Approval Gate (Zero Jargon)
-Never dump raw registry paths, `O1/O2` codes, or dense technical tables. Present **3–4 short, everyday-language bullets** explaining **what** will be cleaned/moved/disabled, **how much space/RAM it frees**, and **why it is safe** (e.g., *"موافق نمسح 45 GB ملفات مؤقتة قديمة؟ ده آمن 100% عشان مجرد بقايا مؤقتة وبرامجك وملفاتك الشخصية محمية ومش هتتلمس"*).
-- **Hard Whitelist (Enforce Silently — Never Touch):** `C:\Windows`, `Program Files`, `ProgramData`, `Users\*\Documents|Desktop|Pictures`, `.venv`, active downloads (`.crdownload`, `.part`, `.tmp`), active VPN/security/Antigravity processes, and unknown high-risk services.
+### O2 — Plain-Language Approval Gate (English First, Arabic On Request)
+Never dump raw registry paths, `O1/O2` codes, or dense technical tables. Present **3–4 short, everyday-language bullets** covering **what** will be cleaned/moved/disabled, **how much space/RAM it frees**, and **why it is safe** (e.g., *"Clear 45 GB of old temporary files? Safe: they are leftovers only, and your personal files and programs are never touched."*).
+- **Language:** Write the approval prompt in English by default. If the user writes in Arabic or asks for it, repeat the same prompt in short Egyptian Arabic, one line per item, with the same numbers (e.g., *"نمسح 45 جيجا ملفات مؤقتة؟ آمنة: دي بقايا بس، وملفاتك وبرامجك مش هتتلمس."*). Never mix both languages inside one bullet.
+- **Hard Whitelist (Enforce Silently — Never Touch):** `C:\Windows`, `Program Files`, `ProgramData`, `Users\*\Documents|Desktop|Pictures`, `.venv`, active downloads (`.crdownload`, `.part`, `.tmp`), active VPN or security processes, any background process belonging to an AI assistant, coding assistant, or editor the user currently has open (identify these by role and by what they are doing, never by a fixed product name), and unknown high-risk services.
 - If the user asks what a temp/cache folder or startup app is before approving, explain it in 2–3 plain-language bullets (with real top examples from O1) before executing.
 - Immediately call `ask_question` with **2 quick questions** in one prompt:
   - **Q1 (Single-select — Cleanup & Offload):**
-    1. **(Recommended) موافق — امسح الكاش الآمن فوراً** (Temp + كاش المتصفحات والنظام، ~X GB).
-    2. **موافق — الكاش الآمن + نقل `Downloads` للبارتشن التاني** (لو فيه مساحة كافية).
-    3. **لا — اكتفي بالفحص فقط** (صفر تغييرات).
-  - **Q2 (Multi-select — Auto-Start Apps, if any found):** State the exact count (e.g., *"لقيت 7 برامج بتشتغل تلقائياً مع فتح الجهاز — اختار البرامج اللي عايز نوقف تشغيلها التلقائي فقط"*), listing each non-essential app by plain name (+ RAM if running) so the user checks only the ones they want disabled.
+    1. **(Recommended) Yes — clear the safe caches now** (Temp + browser and system caches, ~X GB).
+    2. **Yes — safe caches + move `Downloads` to the secondary partition** (if there is enough space).
+    3. **No — audit only** (zero changes).
+    - Arabic switch: *"1) أيوه، امسح الكاش الآمن دلوقتي. 2) أيوه، الكاش + نقل Downloads للبارتشن التاني. 3) لا، فحص بس."*
+  - **Q2 (Multi-select — Auto-Start Apps, if any found):** State the exact count (e.g., *"I found 7 apps that start with Windows — check only the ones you want to stop starting automatically"*), listing each non-essential app by plain name (+ RAM if running) so the user checks only the ones they want disabled.
+    - Arabic switch: *"لقيت 7 برامج بتفتح مع الجهاز — علّم بس على اللي عايز توقف تشغيله التلقائي."*
 - The moment the user submits their choices, proceed immediately through `O3 -> O7` without asking again.
 
 ### O3 — Session Ledger & `undo.ps1` Builder
@@ -46,7 +49,7 @@ Clean only User-approved cache targets, skipping `windows-lean-tune` and any ite
 Disable only User-approved unused Startup apps / background bloat (keeping Windows Defender, audio/GPU drivers, and VPN intact).
 
 ### O7 — Post-Run Health Verifier (Clean Surface Summary)
-Keep the final report short, human-readable, and free of raw path clutter — state exact before/after totals in 3–4 crisp bullets (e.g., *"كان فيه 44.7 GB كاش مؤقت واتمسح"*, *"`Downloads` اتنقل منها X GB إلى `S:\Downloads\`"*, *"اتوقف Y برنامج من التشغيل التلقائي"*, *"المساحة الفاضية على `C:` زادت من A إلى B GB"*), confirm Windows Defender is active, and print the `undo.ps1` path as a safety net.
+Keep the final report short, human-readable, and free of raw path clutter — state exact before/after totals in 3–4 crisp bullets (e.g., *"Cleared 44.7 GB of temporary cache"*, *"Moved X GB out of `Downloads` to `S:\Downloads\`"*, *"Stopped Y apps from starting automatically"*, *"Free space on `C:` went from A to B GB"*), write the same four bullets in short Egyptian Arabic if the user chose Arabic in O2, confirm Windows Defender is active, and print the `undo.ps1` path as a safety net.
 
 ## Never
 - Hard-delete personal files or skip the O1/O2 approval gate.

@@ -18,7 +18,7 @@ Detect input type or call `ask_question` to pick one mode:
 - **From source:** Write normally. Define acronyms on first use.
 - **Connective tissue you supply:** Tag every background addition `[AI-FILL: ...]` (and `%% AI-FILL` inside Mermaid).
 - **Exact commands, flags, parameters, or figures:** NEVER invent them. Use `[command not shown in transcript]`, `[FIGURE: description]`, and `[TRANSCRIPT UNCLEAR]` for cut-off audio.
-- **Scope Boundary:** For **study & reference notes only** — never use for thesis manuscript claims or primary-source evidence ledgers (use `naml-science-evidence`).
+- **Scope Boundary:** For **study & reference notes only** — never use for thesis manuscript claims or primary-source evidence ledgers. If you keep a separate evidence-tracking skill, hand those tasks to it.
 
 ## Mode A — Lecture (`depth: deep | overview`)
 - **Frontmatter:** `title`, `course`, `depth`, `topic_tags`, `key_concepts`, `has_code`, `status: raw`, `source`, `date_captured`.
